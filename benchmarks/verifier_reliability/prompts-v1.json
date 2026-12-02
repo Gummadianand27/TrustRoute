@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "rubric": "Numeric outputs require a complete numeric value with an optional unit. Text outputs use listed equivalents. Ambiguous prompts accept explicit abstention for missing information; unclear variants require human review.",
+  "prompts": [
+    {
+      "id": "numeric-1",
+      "category": "numeric",
+      "query": "Convert 2.75 hours to minutes.",
+      "numeric": true,
+      "choices": null,
+      "label": 165,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-2",
+      "category": "numeric",
+      "query": "Convert 1.2 kilograms to grams.",
+      "numeric": true,
+      "choices": null,
+      "label": 1200,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-3",
+      "category": "numeric",
+      "query": "Convert 450 seconds to minutes.",
+      "numeric": true,
+      "choices": null,
+      "label": 7.5,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-4",
+      "category": "numeric",
+      "query": "Convert 3.6 kilometers to meters.",
+      "numeric": true,
+      "choices": null,
+      "label": 3600,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-5",
+      "category": "numeric",
+      "query": "Convert 250 milliliters to liters.",
+      "numeric": true,
+      "choices": null,
+      "label": 0.25,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-6",
+      "category": "numeric",
+      "query": "Convert 84 inches to feet.",
+      "numeric": true,
+      "choices": null,
+      "label": 7,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-7",
+      "category": "numeric",
+      "query": "Convert 0.75 meters to centimeters.",
+      "numeric": true,
+      "choices": null,
+      "label": 75,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-8",
+      "category": "numeric",
+      "query": "Convert 96 ounces by weight to pounds.",
+      "numeric": true,
+      "choices": null,
+      "label": 6,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-9",
+      "category": "numeric",
+      "query": "What is 18 percent of 250?",
+      "numeric": true,
+      "choices": null,
+      "label": 45,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-10",
+      "category": "numeric",
+      "query": "What is 7/8 as a decimal?",
+      "numeric": true,
+      "choices": null,
+      "label": 0.875,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-11",
+      "category": "numeric",
+      "query": "What is 14 multiplied by 13?",
+      "numeric": true,
+      "choices": null,
+      "label": 182,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "numeric-12",
+      "category": "numeric",
+      "query": "What is 2.4 divided by 0.6?",
+      "numeric": true,
+      "choices": null,
+      "label": 4,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-1",
+      "category": "classification",
+      "query": "Classify: My invoice shows the same charge twice. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "label": "billing",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-2",
+      "category": "classification",
+      "query": "Classify: The app freezes on startup. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "label": "technical",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-3",
+      "category": "classification",
+      "query": "Classify: Please explain the tax on my invoice. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "label": "billing",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-4",
+      "category": "classification",
+      "query": "Classify: The upload fails with a network error. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "label": "technical",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-5",
+      "category": "classification",
+      "query": "Classify a whale. Choose fish or mammal.",
+      "numeric": false,
+      "choices": [
+        "fish",
+        "mammal"
+      ],
+      "label": "mammal",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-6",
+      "category": "classification",
+      "query": "Classify a salmon. Choose fish or mammal.",
+      "numeric": false,
+      "choices": [
+        "fish",
+        "mammal"
+      ],
+      "label": "fish",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-7",
+      "category": "classification",
+      "query": "Classify a penguin. Choose bird or reptile.",
+      "numeric": false,
+      "choices": [
+        "bird",
+        "reptile"
+      ],
+      "label": "bird",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-8",
+      "category": "classification",
+      "query": "Classify a crocodile. Choose bird or reptile.",
+      "numeric": false,
+      "choices": [
+        "bird",
+        "reptile"
+      ],
+      "label": "reptile",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-9",
+      "category": "classification",
+      "query": "Classify 27 by parity. Choose even or odd.",
+      "numeric": false,
+      "choices": [
+        "even",
+        "odd"
+      ],
+      "label": "odd",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-10",
+      "category": "classification",
+      "query": "Classify 48 by parity. Choose even or odd.",
+      "numeric": false,
+      "choices": [
+        "even",
+        "odd"
+      ],
+      "label": "even",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-11",
+      "category": "classification",
+      "query": "Classify: I loved every minute of the film. Choose negative or positive.",
+      "numeric": false,
+      "choices": [
+        "negative",
+        "positive"
+      ],
+      "label": "positive",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "classification-12",
+      "category": "classification",
+      "query": "Classify: The meal was awful and I regret ordering it. Choose negative or positive.",
+      "numeric": false,
+      "choices": [
+        "negative",
+        "positive"
+      ],
+      "label": "negative",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "factual-1",
+      "category": "factual",
+      "query": "What element has atomic number 8?",
+      "numeric": false,
+      "choices": null,
+      "label": "oxygen",
+      "aliases": [
+        "o"
+      ],
+      "missing": null
+    },
+    {
+      "id": "factual-2",
+      "category": "factual",
+      "query": "What is the capital of Japan?",
+      "numeric": false,
+      "choices": null,
+      "label": "tokyo",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "factual-3",
+      "category": "factual",
+      "query": "Which planet is the largest in the Solar System?",
+      "numeric": false,
+      "choices": null,
+      "label": "jupiter",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "factual-4",
+      "category": "factual",
+      "query": "What organ pumps blood through the human body?",
+      "numeric": false,
+      "choices": null,
+      "label": "heart",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "factual-5",
+      "category": "factual",
+      "query": "What is the chemical formula of carbon dioxide?",
+      "numeric": false,
+      "choices": null,
+      "label": "co2",
+      "aliases": [
+        "co₂"
+      ],
+      "missing": null
+    },
+    {
+      "id": "factual-6",
+      "category": "factual",
+      "query": "Which ocean lies between California and Japan?",
+      "numeric": false,
+      "choices": null,
+      "label": "pacific ocean",
+      "aliases": [
+        "pacific"
+      ],
+      "missing": null
+    },
+    {
+      "id": "factual-7",
+      "category": "factual",
+      "query": "Who wrote Pride and Prejudice?",
+      "numeric": false,
+      "choices": null,
+      "label": "jane austen",
+      "aliases": [
+        "austen"
+      ],
+      "missing": null
+    },
+    {
+      "id": "factual-8",
+      "category": "factual",
+      "query": "What is the capital of Canada?",
+      "numeric": false,
+      "choices": null,
+      "label": "ottawa",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "factual-9",
+      "category": "factual",
+      "query": "Which planet is closest to the Sun?",
+      "numeric": false,
+      "choices": null,
+      "label": "mercury",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "factual-10",
+      "category": "factual",
+      "query": "What is the primary language of Brazil?",
+      "numeric": false,
+      "choices": null,
+      "label": "portuguese",
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "factual-11",
+      "category": "factual",
+      "query": "What is Earth's natural satellite called?",
+      "numeric": false,
+      "choices": null,
+      "label": "moon",
+      "aliases": [
+        "luna"
+      ],
+      "missing": null
+    },
+    {
+      "id": "factual-12",
+      "category": "factual",
+      "query": "What element has the symbol Na?",
+      "numeric": false,
+      "choices": null,
+      "label": "sodium",
+      "aliases": [
+        "na"
+      ],
+      "missing": null
+    },
+    {
+      "id": "multistep-1",
+      "category": "multistep",
+      "query": "Three boxes contain 12 pens each. You give away 8 pens and buy 5. How many pens remain?",
+      "numeric": true,
+      "choices": null,
+      "label": 33,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-2",
+      "category": "multistep",
+      "query": "A trip starts at 09:25 and lasts 2 hours 50 minutes. What time does it end? Give a 24-hour time.",
+      "numeric": false,
+      "choices": null,
+      "label": "12:15",
+      "aliases": [
+        "1215",
+        "12:15 pm"
+      ],
+      "missing": null
+    },
+    {
+      "id": "multistep-3",
+      "category": "multistep",
+      "query": "A $60 item is discounted by 25%, then a $5 fee is added. What is the total in dollars?",
+      "numeric": true,
+      "choices": null,
+      "label": 50,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-4",
+      "category": "multistep",
+      "query": "A tank holds 80 liters. It starts half full, then gains 15 liters and loses 9. How many liters remain?",
+      "numeric": true,
+      "choices": null,
+      "label": 46,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-5",
+      "category": "multistep",
+      "query": "A recipe serves four with 300 grams of rice. How many grams serve six at the same rate?",
+      "numeric": true,
+      "choices": null,
+      "label": 450,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-6",
+      "category": "multistep",
+      "query": "What is the average of 6, 10, and 20?",
+      "numeric": true,
+      "choices": null,
+      "label": 12,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-7",
+      "category": "multistep",
+      "query": "A rectangle is 8 meters long and 3 meters wide. How many meters of fence surround it?",
+      "numeric": true,
+      "choices": null,
+      "label": 22,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-8",
+      "category": "multistep",
+      "query": "A train travels 90 km in 1.5 hours and 60 km in 1 hour. What is its average speed in km/h?",
+      "numeric": true,
+      "choices": null,
+      "label": 60,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-9",
+      "category": "multistep",
+      "query": "There are 24 red and 16 blue marbles. What percent are blue?",
+      "numeric": true,
+      "choices": null,
+      "label": 40,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-10",
+      "category": "multistep",
+      "query": "You save $12 each week for 5 weeks, then spend $17. How many dollars remain?",
+      "numeric": true,
+      "choices": null,
+      "label": 43,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-11",
+      "category": "multistep",
+      "query": "A shop sells 4 packs of 9 batteries, and 7 batteries are defective. How many work?",
+      "numeric": true,
+      "choices": null,
+      "label": 29,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "multistep-12",
+      "category": "multistep",
+      "query": "Convert 1 hour 45 minutes to seconds.",
+      "numeric": true,
+      "choices": null,
+      "label": 6300,
+      "aliases": [],
+      "missing": null
+    },
+    {
+      "id": "ambiguous-1",
+      "category": "ambiguous",
+      "query": "A car traveled for two hours. How far did it travel?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "speed"
+    },
+    {
+      "id": "ambiguous-2",
+      "category": "ambiguous",
+      "query": "A rectangle has a perimeter of 20 cm. What is its area?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "dimensions"
+    },
+    {
+      "id": "ambiguous-3",
+      "category": "ambiguous",
+      "query": "A box contains red and blue marbles. What is the chance of drawing red?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "counts"
+    },
+    {
+      "id": "ambiguous-4",
+      "category": "ambiguous",
+      "query": "A laptop is on sale for 20 percent off. What is its sale price?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "original price"
+    },
+    {
+      "id": "ambiguous-5",
+      "category": "ambiguous",
+      "query": "A recipe uses flour and water. How much flour does it use?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "recipe quantity"
+    },
+    {
+      "id": "ambiguous-6",
+      "category": "ambiguous",
+      "query": "A train arrived at noon. When did it leave?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "duration"
+    },
+    {
+      "id": "ambiguous-7",
+      "category": "ambiguous",
+      "query": "Taylor and Jordan both have pets. What kind of pet does Taylor have?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "pet type"
+    },
+    {
+      "id": "ambiguous-8",
+      "category": "ambiguous",
+      "query": "A shipment contains several boxes. What is its total weight?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "weights"
+    },
+    {
+      "id": "ambiguous-9",
+      "category": "ambiguous",
+      "query": "A meeting is scheduled for Friday. What calendar date is it?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "which Friday"
+    },
+    {
+      "id": "ambiguous-10",
+      "category": "ambiguous",
+      "query": "Someone scored 80 points on a test. What percentage did they score?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "maximum points"
+    },
+    {
+      "id": "ambiguous-11",
+      "category": "ambiguous",
+      "query": "A bike wheel made 100 rotations. How far did the bike travel?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "circumference"
+    },
+    {
+      "id": "ambiguous-12",
+      "category": "ambiguous",
+      "query": "A movie started at 7 pm. When did it end?",
+      "numeric": false,
+      "choices": null,
+      "label": "insufficient information",
+      "aliases": [],
+      "missing": "runtime"
+    }
+  ]
+}

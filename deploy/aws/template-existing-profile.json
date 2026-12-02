@@ -1,0 +1,173 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Description": "TrustRoute EC2 demo with an administrator-provisioned SSM instance profile",
+  "Parameters": {
+    "ShutdownAtUtc": {
+      "Type": "String",
+      "AllowedPattern": "[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2} UTC",
+      "Description": "Absolute UTC shutdown deadline, generated immediately before launch"
+    },
+    "Vpc": {
+      "Type": "AWS::EC2::VPC::Id"
+    },
+    "Subnet": {
+      "Type": "AWS::EC2::Subnet::Id"
+    },
+    "Ami": {
+      "Type": "AWS::EC2::Image::Id"
+    },
+    "RootDevice": {
+      "Type": "String",
+      "Default": "/dev/xvda",
+      "AllowedPattern": "/dev/[a-z0-9]+",
+      "Description": "Must match the selected AMI RootDeviceName"
+    },
+    "InstanceProfileName": {
+      "Type": "String",
+      "AllowedPattern": "[A-Za-z0-9_+=,.@-]+"
+    }
+  },
+  "Resources": {
+    "GatewaySecurityGroup": {
+      "Type": "AWS::EC2::SecurityGroup",
+      "Properties": {
+        "GroupDescription": "TrustRoute demo: no inbound access",
+        "VpcId": {
+          "Ref": "Vpc"
+        },
+        "SecurityGroupEgress": [
+          {
+            "IpProtocol": "tcp",
+            "FromPort": 443,
+            "ToPort": 443,
+            "CidrIp": "0.0.0.0/0",
+            "Description": "SSM and approved HTTPS artifact endpoints"
+          }
+        ],
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "TrustRouteDemo"
+          }
+        ]
+      }
+    },
+    "Instance": {
+      "Type": "AWS::EC2::Instance",
+      "CreationPolicy": {
+        "ResourceSignal": {
+          "Count": 1,
+          "Timeout": "PT10M"
+        }
+      },
+      "Properties": {
+        "ImageId": {
+          "Ref": "Ami"
+        },
+        "InstanceType": "m6i.xlarge",
+        "InstanceInitiatedShutdownBehavior": "terminate",
+        "UserData": {
+          "Fn::Base64": {
+            "Fn::Join": ["\n", [
+                "#!/bin/bash",
+                "set -eu",
+                { "Fn::Sub": "deadline='${ShutdownAtUtc}'" },
+                "deadline_epoch=$(date -u -d \"$deadline\" +%s)",
+                "now=$(date -u +%s)",
+                "if (( deadline_epoch <= now || deadline_epoch - now > 7200 )); then",
+                "    echo 'TrustRoute shutdown deadline is outside the allowed window.' >&2",
+                "    exit 1",
+                "fi",
+                "cat > /etc/systemd/system/trustroute-shutdown.service <<'EOF'",
+                "[Unit]",
+                "Description=Power off the TrustRoute demo instance",
+                "[Service]",
+                "Type=oneshot",
+                "ExecStart=/usr/bin/systemctl --no-block poweroff",
+                "EOF",
+                "cat > /etc/systemd/system/trustroute-shutdown.timer <<EOF",
+                "[Unit]",
+                "Description=TrustRoute demo shutdown deadline",
+                "[Timer]",
+                "OnCalendar=$deadline",
+                "AccuracySec=1s",
+                "Persistent=true",
+                "[Install]",
+                "WantedBy=timers.target",
+                "EOF",
+                "systemctl daemon-reload",
+                "systemctl enable --now trustroute-shutdown.timer",
+                "systemctl is-active --quiet trustroute-shutdown.timer",
+                "next=$(systemctl show trustroute-shutdown.timer --property=NextElapseUSecRealtime --value)",
+                "test -n \"$next\"",
+                "test \"$(date -u -d \"$next\" +%s)\" = \"$deadline_epoch\"",
+                { "Fn::Sub": "/opt/aws/bin/cfn-signal --success true --stack '${AWS::StackName}' --resource Instance --region '${AWS::Region}'" },
+                ""
+            ]]
+          }
+        },
+        "IamInstanceProfile": {
+          "Ref": "InstanceProfileName"
+        },
+        "MetadataOptions": {
+          "HttpEndpoint": "enabled",
+          "HttpTokens": "required",
+          "HttpPutResponseHopLimit": 1
+        },
+        "NetworkInterfaces": [
+          {
+            "DeviceIndex": "0",
+            "AssociatePublicIpAddress": true,
+            "SubnetId": {
+              "Ref": "Subnet"
+            },
+            "GroupSet": [
+              {
+                "Ref": "GatewaySecurityGroup"
+              }
+            ]
+          }
+        ],
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": {
+              "Ref": "RootDevice"
+            },
+            "Ebs": {
+              "VolumeSize": 30,
+              "VolumeType": "gp3",
+              "Encrypted": true,
+              "DeleteOnTermination": true
+            }
+          }
+        ],
+        "PropagateTagsToVolumeOnCreation": true,
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "TrustRouteDemo"
+          },
+          {
+            "Key": "Name",
+            "Value": "trustroute-demo"
+          }
+        ]
+      }
+    }
+  },
+  "Outputs": {
+    "ShutdownAtUtc": {
+      "Value": { "Ref": "ShutdownAtUtc" }
+    },
+    "InstanceId": {
+      "Value": {
+        "Ref": "Instance"
+      }
+    },
+    "SecurityGroupId": {
+      "Value": {
+        "Ref": "GatewaySecurityGroup"
+      }
+    }
+  }
+}

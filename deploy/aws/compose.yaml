@@ -1,0 +1,30 @@
+services:
+  gateway:
+    image: "${TRUSTROUTE_IMAGE:?Set the approved gateway image ID}"
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      TRUSTROUTE_OLLAMA_URL: http://ollama:11434
+      TRUSTROUTE_CONFIDENTIAL_OPERATIONS_SHA256: "${TRUSTROUTE_CONFIDENTIAL_OPERATIONS_SHA256:?Set the confidential verifier digest}"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    cpus: 1.0
+    mem_limit: 256m
+    pids_limit: 64
+    restart: "no"
+    networks: [inference, access]
+  ollama:
+    image: "${OLLAMA_IMAGE:?Set the approved Ollama image digest}"
+    volumes:
+      - type: bind
+        source: "${TRUSTROUTE_MODEL_DIR:?Set the extracted approved Ollama model directory}"
+        target: /root/.ollama/models
+        bind:
+          create_host_path: false
+    restart: "no"
+    networks: [inference]
+networks:
+  inference:
+    internal: true
+  access:
+    driver: bridge

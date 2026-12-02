@@ -1,0 +1,14 @@
+{
+  "n": 120,
+  "model": "x-ai/grok-4.6",
+  "provider": "openrouter",
+  "original_grader_accuracy": 0.9333333333333333,
+  "baseline_original_grader_accuracy": 0.9833333333333333,
+  "router_audited_correct": 112,
+  "baseline_audited_correct": 118,
+  "savings": 0.6749318416846855,
+  "baseline_recorded_cost": 0.340384,
+  "router_modeled_cost": 0.110648,
+  "escalation_count": 38,
+  "baseline_preserved": true
+}

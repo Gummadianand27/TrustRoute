@@ -1,0 +1,30 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+# The response cache is a local build artifact, not a result.
+output/cache.sqlite
+# The raw GSM8K download. data/queries.json holds the vendored slice we use.
+data/_gsm8k_test.jsonl
+# Local preservation/reconstruction materials, outside the tutorial runtime.
+archive/
+tmp/
+# Local experiments and collection diagnostics are retained on disk only.
+experiments/
+*.sqlite*
+**/.matplotlib/
+**/output/*errors.jsonl
+**/output/connection-retries.jsonl
+**/output/completion-error.json
+*.egg-info/
+build/
+dist/
+# Local deployment bundles, model weights, and operational credentials.
+*.tar
+*.tar.gz
+*.gguf
+*.safetensors
+*.pem
+*.key
+*.log
+.aws/

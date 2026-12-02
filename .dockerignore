@@ -1,0 +1,11 @@
+**
+!Dockerfile
+!requirements-gateway.txt
+!trustroute/
+!trustroute/*.py
+!runs/
+!runs/grok-openrouter-final/
+!runs/grok-openrouter-final/src/
+!runs/grok-openrouter-final/src/router.py
+!runs/grok-openrouter-final/src/verifier.py
+!runs/grok-openrouter-final/src/grader.py

@@ -1,0 +1,5 @@
+# Preserve benchmark source/data bytes across Windows and Linux checkouts.
+# Recorded SHA-256 provenance hashes include original line endings.
+* -text
+# Recognize preserved CRLF endings during whitespace checks; keep other checks enabled.
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

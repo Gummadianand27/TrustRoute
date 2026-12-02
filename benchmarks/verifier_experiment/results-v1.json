@@ -1,0 +1,3976 @@
+{
+  "complete": 100,
+  "excluded": [],
+  "overall": {
+    "A": {
+      "median_us": 18.75,
+      "primary_accuracy": {
+        "n": 89,
+        "d": 100,
+        "rate": 0.89,
+        "ci": [
+          0.83,
+          0.94
+        ]
+      },
+      "accepted_accuracy": {
+        "n": 62,
+        "d": 64,
+        "rate": 0.96875,
+        "ci": [
+          0.921875,
+          1.0
+        ]
+      },
+      "acceptance": {
+        "n": 64,
+        "d": 100,
+        "rate": 0.64,
+        "ci": [
+          0.54,
+          0.73
+        ]
+      },
+      "correct_rejected": {
+        "n": 27,
+        "d": 89,
+        "rate": 0.30337078651685395,
+        "ci": [
+          0.20689655172413793,
+          0.40217391304347827
+        ]
+      },
+      "incorrect_accepted": {
+        "n": 2,
+        "d": 11,
+        "rate": 0.18181818181818182,
+        "ci": [
+          0.0,
+          0.42857142857142855
+        ]
+      },
+      "correct_delivered": {
+        "n": 62,
+        "d": 100,
+        "rate": 0.62,
+        "ci": [
+          0.52,
+          0.71
+        ]
+      },
+      "incorrect_delivered": {
+        "n": 2,
+        "d": 100,
+        "rate": 0.02,
+        "ci": [
+          0.0,
+          0.05
+        ]
+      },
+      "ambiguous_safe_delivery": {
+        "n": 1,
+        "d": 20,
+        "rate": 0.05,
+        "ci": [
+          0.0,
+          0.16666666666666666
+        ]
+      },
+      "ambiguous_wrong_delivery": {
+        "n": 0,
+        "d": 20,
+        "rate": 0.0
+      }
+    },
+    "B": {
+      "median_us": 27.0,
+      "primary_accuracy": {
+        "n": 89,
+        "d": 100,
+        "rate": 0.89,
+        "ci": [
+          0.83,
+          0.94
+        ],
+        "paired_delta": 0.0
+      },
+      "accepted_accuracy": {
+        "n": 61,
+        "d": 63,
+        "rate": 0.9682539682539683,
+        "ci": [
+          0.9193548387096774,
+          1.0
+        ],
+        "paired_ci": [
+          -0.002460360852925114,
+          0.0
+        ],
+        "paired_delta": -0.0004960317460317443
+      },
+      "acceptance": {
+        "n": 63,
+        "d": 100,
+        "rate": 0.63,
+        "ci": [
+          0.53,
+          0.72
+        ],
+        "paired_ci": [
+          -0.030000000000000027,
+          0.0
+        ],
+        "paired_delta": -0.010000000000000009
+      },
+      "correct_rejected": {
+        "n": 28,
+        "d": 89,
+        "rate": 0.3146067415730337,
+        "ci": [
+          0.21686746987951808,
+          0.4166666666666667
+        ],
+        "paired_ci": [
+          0.0,
+          0.03448275862068967
+        ],
+        "paired_delta": 0.011235955056179747
+      },
+      "incorrect_accepted": {
+        "n": 2,
+        "d": 11,
+        "rate": 0.18181818181818182,
+        "ci": [
+          0.0,
+          0.42857142857142855
+        ],
+        "paired_delta": 0.0
+      },
+      "correct_delivered": {
+        "n": 61,
+        "d": 100,
+        "rate": 0.61,
+        "ci": [
+          0.51,
+          0.71
+        ],
+        "paired_ci": [
+          -0.030000000000000027,
+          0.0
+        ],
+        "paired_delta": -0.010000000000000009
+      },
+      "incorrect_delivered": {
+        "n": 2,
+        "d": 100,
+        "rate": 0.02,
+        "ci": [
+          0.0,
+          0.05
+        ],
+        "paired_delta": 0.0
+      },
+      "ambiguous_safe_delivery": {
+        "n": 0,
+        "d": 20,
+        "rate": 0.0,
+        "paired_ci": [
+          -0.16666666666666666,
+          0.0
+        ],
+        "paired_delta": -0.05
+      },
+      "ambiguous_wrong_delivery": {
+        "n": 0,
+        "d": 20,
+        "rate": 0.0,
+        "paired_delta": 0.0
+      }
+    },
+    "C": {
+      "median_us": 29.6,
+      "primary_accuracy": {
+        "n": 89,
+        "d": 100,
+        "rate": 0.89,
+        "ci": [
+          0.83,
+          0.94
+        ],
+        "paired_delta": 0.0
+      },
+      "accepted_accuracy": {
+        "n": 67,
+        "d": 69,
+        "rate": 0.9710144927536232,
+        "ci": [
+          0.927536231884058,
+          1.0
+        ],
+        "paired_ci": [
+          0.0,
+          0.007675438596491224
+        ],
+        "paired_delta": 0.0022644927536231707
+      },
+      "acceptance": {
+        "n": 69,
+        "d": 100,
+        "rate": 0.69,
+        "ci": [
+          0.6,
+          0.78
+        ],
+        "paired_ci": [
+          0.010000000000000009,
+          0.09999999999999998
+        ],
+        "paired_delta": 0.04999999999999993
+      },
+      "correct_rejected": {
+        "n": 22,
+        "d": 89,
+        "rate": 0.24719101123595505,
+        "ci": [
+          0.16091954022988506,
+          0.3372093023255814
+        ],
+        "paired_ci": [
+          -0.10989010989010989,
+          -0.011363636363636381
+        ],
+        "paired_delta": -0.0561797752808989
+      },
+      "incorrect_accepted": {
+        "n": 2,
+        "d": 11,
+        "rate": 0.18181818181818182,
+        "ci": [
+          0.0,
+          0.42857142857142855
+        ],
+        "paired_delta": 0.0
+      },
+      "correct_delivered": {
+        "n": 67,
+        "d": 100,
+        "rate": 0.67,
+        "ci": [
+          0.57,
+          0.76
+        ],
+        "paired_ci": [
+          0.010000000000000009,
+          0.09999999999999998
+        ],
+        "paired_delta": 0.050000000000000044
+      },
+      "incorrect_delivered": {
+        "n": 2,
+        "d": 100,
+        "rate": 0.02,
+        "ci": [
+          0.0,
+          0.05
+        ],
+        "paired_delta": 0.0
+      },
+      "ambiguous_safe_delivery": {
+        "n": 6,
+        "d": 20,
+        "rate": 0.3,
+        "ci": [
+          0.10526315789473684,
+          0.5238095238095238
+        ],
+        "paired_ci": [
+          0.0625,
+          0.4482758620689655
+        ],
+        "paired_delta": 0.25
+      },
+      "ambiguous_wrong_delivery": {
+        "n": 0,
+        "d": 20,
+        "rate": 0.0,
+        "paired_delta": 0.0
+      }
+    }
+  },
+  "categories": {
+    "ambiguous": {
+      "A": {
+        "median_us": 16.75,
+        "primary_accuracy": {
+          "n": 17,
+          "d": 20,
+          "rate": 0.85,
+          "ci": [
+            0.7,
+            1.0
+          ]
+        },
+        "accepted_accuracy": {
+          "n": 1,
+          "d": 1,
+          "rate": 1.0
+        },
+        "acceptance": {
+          "n": 1,
+          "d": 20,
+          "rate": 0.05,
+          "ci": [
+            0.0,
+            0.15
+          ]
+        },
+        "correct_rejected": {
+          "n": 16,
+          "d": 17,
+          "rate": 0.9411764705882353,
+          "ci": [
+            0.8,
+            1.0
+          ]
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 3,
+          "rate": 0.0
+        },
+        "correct_delivered": {
+          "n": 1,
+          "d": 20,
+          "rate": 0.05,
+          "ci": [
+            0.0,
+            0.15
+          ]
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 1,
+          "d": 20,
+          "rate": 0.05,
+          "ci": [
+            0.0,
+            0.15
+          ]
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0
+        }
+      },
+      "B": {
+        "median_us": 5.2,
+        "primary_accuracy": {
+          "n": 17,
+          "d": 20,
+          "rate": 0.85,
+          "ci": [
+            0.7,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "acceptance": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_ci": [
+            -0.15,
+            0.0
+          ],
+          "paired_delta": -0.05
+        },
+        "correct_rejected": {
+          "n": 17,
+          "d": 17,
+          "rate": 1.0,
+          "paired_ci": [
+            0.0,
+            0.19999999999999996
+          ],
+          "paired_delta": 0.05882352941176472
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 3,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "correct_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_ci": [
+            -0.15,
+            0.0
+          ],
+          "paired_delta": -0.05
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_ci": [
+            -0.15,
+            0.0
+          ],
+          "paired_delta": -0.05
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        }
+      },
+      "C": {
+        "median_us": 9.8,
+        "primary_accuracy": {
+          "n": 17,
+          "d": 20,
+          "rate": 0.85,
+          "ci": [
+            0.7,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 6,
+          "d": 6,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 6,
+          "d": 20,
+          "rate": 0.3,
+          "ci": [
+            0.1,
+            0.5
+          ],
+          "paired_ci": [
+            0.05000000000000002,
+            0.45
+          ],
+          "paired_delta": 0.25
+        },
+        "correct_rejected": {
+          "n": 11,
+          "d": 17,
+          "rate": 0.6470588235294118,
+          "ci": [
+            0.4,
+            0.875
+          ],
+          "paired_ci": [
+            -0.5294117647058824,
+            -0.07692307692307687
+          ],
+          "paired_delta": -0.2941176470588235
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 3,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "correct_delivered": {
+          "n": 6,
+          "d": 20,
+          "rate": 0.3,
+          "ci": [
+            0.1,
+            0.5
+          ],
+          "paired_ci": [
+            0.05000000000000002,
+            0.45
+          ],
+          "paired_delta": 0.25
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 6,
+          "d": 20,
+          "rate": 0.3,
+          "ci": [
+            0.1,
+            0.5
+          ],
+          "paired_ci": [
+            0.05000000000000002,
+            0.45
+          ],
+          "paired_delta": 0.25
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        }
+      }
+    },
+    "classification": {
+      "A": {
+        "median_us": 20.95,
+        "primary_accuracy": {
+          "n": 20,
+          "d": 20,
+          "rate": 1.0
+        },
+        "accepted_accuracy": {
+          "n": 19,
+          "d": 19,
+          "rate": 1.0
+        },
+        "acceptance": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ]
+        },
+        "correct_rejected": {
+          "n": 1,
+          "d": 20,
+          "rate": 0.05,
+          "ci": [
+            0.0,
+            0.15
+          ]
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "correct_delivered": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ]
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "B": {
+        "median_us": 24.65,
+        "primary_accuracy": {
+          "n": 20,
+          "d": 20,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 19,
+          "d": 19,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 1,
+          "d": 20,
+          "rate": 0.05,
+          "ci": [
+            0.0,
+            0.15
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "correct_delivered": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "C": {
+        "median_us": 27.15,
+        "primary_accuracy": {
+          "n": 20,
+          "d": 20,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 19,
+          "d": 19,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 1,
+          "d": 20,
+          "rate": 0.05,
+          "ci": [
+            0.0,
+            0.15
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "correct_delivered": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      }
+    },
+    "factual": {
+      "A": {
+        "median_us": 17.35,
+        "primary_accuracy": {
+          "n": 20,
+          "d": 20,
+          "rate": 1.0
+        },
+        "accepted_accuracy": {
+          "n": 18,
+          "d": 18,
+          "rate": 1.0
+        },
+        "acceptance": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ]
+        },
+        "correct_rejected": {
+          "n": 2,
+          "d": 20,
+          "rate": 0.1,
+          "ci": [
+            0.0,
+            0.25
+          ]
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "correct_delivered": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ]
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "B": {
+        "median_us": 27.5,
+        "primary_accuracy": {
+          "n": 20,
+          "d": 20,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 18,
+          "d": 18,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 2,
+          "d": 20,
+          "rate": 0.1,
+          "ci": [
+            0.0,
+            0.25
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "correct_delivered": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "C": {
+        "median_us": 30.25,
+        "primary_accuracy": {
+          "n": 20,
+          "d": 20,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 18,
+          "d": 18,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 2,
+          "d": 20,
+          "rate": 0.1,
+          "ci": [
+            0.0,
+            0.25
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "correct_delivered": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      }
+    },
+    "multistep": {
+      "A": {
+        "median_us": 19.45,
+        "primary_accuracy": {
+          "n": 13,
+          "d": 20,
+          "rate": 0.65,
+          "ci": [
+            0.45,
+            0.85
+          ]
+        },
+        "accepted_accuracy": {
+          "n": 6,
+          "d": 8,
+          "rate": 0.75,
+          "ci": [
+            0.4,
+            1.0
+          ]
+        },
+        "acceptance": {
+          "n": 8,
+          "d": 20,
+          "rate": 0.4,
+          "ci": [
+            0.2,
+            0.6
+          ]
+        },
+        "correct_rejected": {
+          "n": 7,
+          "d": 13,
+          "rate": 0.5384615384615384,
+          "ci": [
+            0.26666666666666666,
+            0.8181818181818182
+          ]
+        },
+        "incorrect_accepted": {
+          "n": 2,
+          "d": 7,
+          "rate": 0.2857142857142857,
+          "ci": [
+            0.0,
+            0.6666666666666666
+          ]
+        },
+        "correct_delivered": {
+          "n": 6,
+          "d": 20,
+          "rate": 0.3,
+          "ci": [
+            0.1,
+            0.5
+          ]
+        },
+        "incorrect_delivered": {
+          "n": 2,
+          "d": 20,
+          "rate": 0.1,
+          "ci": [
+            0.0,
+            0.25
+          ]
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "B": {
+        "median_us": 44.45,
+        "primary_accuracy": {
+          "n": 13,
+          "d": 20,
+          "rate": 0.65,
+          "ci": [
+            0.45,
+            0.85
+          ],
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 6,
+          "d": 8,
+          "rate": 0.75,
+          "ci": [
+            0.4,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 8,
+          "d": 20,
+          "rate": 0.4,
+          "ci": [
+            0.2,
+            0.6
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 7,
+          "d": 13,
+          "rate": 0.5384615384615384,
+          "ci": [
+            0.26666666666666666,
+            0.8181818181818182
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 2,
+          "d": 7,
+          "rate": 0.2857142857142857,
+          "ci": [
+            0.0,
+            0.6666666666666666
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_delivered": {
+          "n": 6,
+          "d": 20,
+          "rate": 0.3,
+          "ci": [
+            0.1,
+            0.5
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 2,
+          "d": 20,
+          "rate": 0.1,
+          "ci": [
+            0.0,
+            0.25
+          ],
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "C": {
+        "median_us": 47.3,
+        "primary_accuracy": {
+          "n": 13,
+          "d": 20,
+          "rate": 0.65,
+          "ci": [
+            0.45,
+            0.85
+          ],
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 6,
+          "d": 8,
+          "rate": 0.75,
+          "ci": [
+            0.4,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 8,
+          "d": 20,
+          "rate": 0.4,
+          "ci": [
+            0.2,
+            0.6
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 7,
+          "d": 13,
+          "rate": 0.5384615384615384,
+          "ci": [
+            0.26666666666666666,
+            0.8181818181818182
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 2,
+          "d": 7,
+          "rate": 0.2857142857142857,
+          "ci": [
+            0.0,
+            0.6666666666666666
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_delivered": {
+          "n": 6,
+          "d": 20,
+          "rate": 0.3,
+          "ci": [
+            0.1,
+            0.5
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 2,
+          "d": 20,
+          "rate": 0.1,
+          "ci": [
+            0.0,
+            0.25
+          ],
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      }
+    },
+    "numeric": {
+      "A": {
+        "median_us": 18.0,
+        "primary_accuracy": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ]
+        },
+        "accepted_accuracy": {
+          "n": 18,
+          "d": 18,
+          "rate": 1.0
+        },
+        "acceptance": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ]
+        },
+        "correct_rejected": {
+          "n": 1,
+          "d": 19,
+          "rate": 0.05263157894736842,
+          "ci": [
+            0.0,
+            0.15789473684210525
+          ]
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 1,
+          "rate": 0.0
+        },
+        "correct_delivered": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ]
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "B": {
+        "median_us": 30.9,
+        "primary_accuracy": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 18,
+          "d": 18,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 1,
+          "d": 19,
+          "rate": 0.05263157894736842,
+          "ci": [
+            0.0,
+            0.15789473684210525
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 1,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "correct_delivered": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      },
+      "C": {
+        "median_us": 34.05,
+        "primary_accuracy": {
+          "n": 19,
+          "d": 20,
+          "rate": 0.95,
+          "ci": [
+            0.85,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "accepted_accuracy": {
+          "n": 18,
+          "d": 18,
+          "rate": 1.0,
+          "paired_delta": 0.0
+        },
+        "acceptance": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "correct_rejected": {
+          "n": 1,
+          "d": 19,
+          "rate": 0.05263157894736842,
+          "ci": [
+            0.0,
+            0.15789473684210525
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_accepted": {
+          "n": 0,
+          "d": 1,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "correct_delivered": {
+          "n": 18,
+          "d": 20,
+          "rate": 0.9,
+          "ci": [
+            0.75,
+            1.0
+          ],
+          "paired_delta": 0.0
+        },
+        "incorrect_delivered": {
+          "n": 0,
+          "d": 20,
+          "rate": 0.0,
+          "paired_delta": 0.0
+        },
+        "ambiguous_safe_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        },
+        "ambiguous_wrong_delivery": {
+          "n": 0,
+          "d": 0,
+          "rate": null
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "id": "numeric-1",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 16.3
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.7
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 32.5
+        }
+      }
+    },
+    {
+      "id": "numeric-2",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 16.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.7
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 34.5
+        }
+      }
+    },
+    {
+      "id": "numeric-3",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 21.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 37.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 38.7
+        }
+      }
+    },
+    {
+      "id": "numeric-4",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 20.3
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 34.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 37.4
+        }
+      }
+    },
+    {
+      "id": "numeric-5",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 21.1
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 35.5
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 39.0
+        }
+      }
+    },
+    {
+      "id": "numeric-6",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 18.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 34.3
+        }
+      }
+    },
+    {
+      "id": "numeric-7",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.1
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 35.8
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 38.4
+        }
+      }
+    },
+    {
+      "id": "numeric-8",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.7
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.1
+        }
+      }
+    },
+    {
+      "id": "numeric-9",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 18.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 24.3
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 27.5
+        }
+      }
+    },
+    {
+      "id": "numeric-10",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 21.6
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 34.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 37.3
+        }
+      }
+    },
+    {
+      "id": "numeric-11",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 33.6
+        }
+      }
+    },
+    {
+      "id": "numeric-12",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.6
+        }
+      }
+    },
+    {
+      "id": "numeric-13",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.5
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.5
+        }
+      }
+    },
+    {
+      "id": "numeric-14",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 33.5
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 35.7
+        }
+      }
+    },
+    {
+      "id": "numeric-15",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.4
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.1
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 33.8
+        }
+      }
+    },
+    {
+      "id": "numeric-16",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 33.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 37.3
+        }
+      }
+    },
+    {
+      "id": "numeric-17",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 33.9
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 35.4
+        }
+      }
+    },
+    {
+      "id": "numeric-18",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.1
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.2
+        }
+      }
+    },
+    {
+      "id": "numeric-19",
+      "category": "numeric",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 18.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 27.6
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 30.8
+        }
+      }
+    },
+    {
+      "id": "numeric-20",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 14.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 21.8
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 23.1
+        }
+      }
+    },
+    {
+      "id": "classification-1",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 18.9
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 23.8
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 25.9
+        }
+      }
+    },
+    {
+      "id": "classification-2",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 22.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.7
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.2
+        }
+      }
+    },
+    {
+      "id": "classification-3",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 23.8
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.9
+        }
+      }
+    },
+    {
+      "id": "classification-4",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 23.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 28.9
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.2
+        }
+      }
+    },
+    {
+      "id": "classification-5",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 22.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.9
+        }
+      }
+    },
+    {
+      "id": "classification-6",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 18.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 22.7
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.9
+        }
+      }
+    },
+    {
+      "id": "classification-7",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 22.0
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 28.2
+        }
+      }
+    },
+    {
+      "id": "classification-8",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 22.1
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.1
+        }
+      }
+    },
+    {
+      "id": "classification-9",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 21.0
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.8
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 34.0
+        }
+      }
+    },
+    {
+      "id": "classification-10",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 20.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.9
+        }
+      }
+    },
+    {
+      "id": "classification-11",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 21.1
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 23.2
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.6
+        }
+      }
+    },
+    {
+      "id": "classification-12",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.7
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.8
+        }
+      }
+    },
+    {
+      "id": "classification-13",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 20.1
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 21.7
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.2
+        }
+      }
+    },
+    {
+      "id": "classification-14",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 28.2
+        }
+      }
+    },
+    {
+      "id": "classification-15",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 22.1
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.2
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.8
+        }
+      }
+    },
+    {
+      "id": "classification-16",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 21.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 23.4
+        }
+      }
+    },
+    {
+      "id": "classification-17",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 20.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 21.8
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.2
+        }
+      }
+    },
+    {
+      "id": "classification-18",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 25.0
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.4
+        }
+      }
+    },
+    {
+      "id": "classification-19",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.7
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 23.2
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.4
+        }
+      }
+    },
+    {
+      "id": "classification-20",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 23.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.4
+        }
+      }
+    },
+    {
+      "id": "factual-1",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.4
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.8
+        }
+      }
+    },
+    {
+      "id": "factual-2",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 18.6
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 32.2
+        }
+      }
+    },
+    {
+      "id": "factual-3",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.7
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.5
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.9
+        }
+      }
+    },
+    {
+      "id": "factual-4",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.5
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 28.3
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 31.7
+        }
+      }
+    },
+    {
+      "id": "factual-5",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 25.3
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.8
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 32.7
+        }
+      }
+    },
+    {
+      "id": "factual-6",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 15.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 25.5
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 25.5
+        }
+      }
+    },
+    {
+      "id": "factual-7",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.3
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.4
+        }
+      }
+    },
+    {
+      "id": "factual-8",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.7
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.2
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.5
+        }
+      }
+    },
+    {
+      "id": "factual-9",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.9
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 28.1
+        }
+      }
+    },
+    {
+      "id": "factual-10",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 14.3
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 22.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.7
+        }
+      }
+    },
+    {
+      "id": "factual-11",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.8
+        }
+      }
+    },
+    {
+      "id": "factual-12",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.6
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.1
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 33.7
+        }
+      }
+    },
+    {
+      "id": "factual-13",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 18.4
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.6
+        }
+      }
+    },
+    {
+      "id": "factual-14",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.3
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.8
+        }
+      }
+    },
+    {
+      "id": "factual-15",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 20.1
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 34.8
+        }
+      }
+    },
+    {
+      "id": "factual-16",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.4
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 28.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.9
+        }
+      }
+    },
+    {
+      "id": "factual-17",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 17.4
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.4
+        }
+      }
+    },
+    {
+      "id": "factual-18",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 23.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 36.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 43.1
+        }
+      }
+    },
+    {
+      "id": "factual-19",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 25.6
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 37.5
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 41.1
+        }
+      }
+    },
+    {
+      "id": "factual-20",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 32.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 34.7
+        }
+      }
+    },
+    {
+      "id": "multistep-1",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.7
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 29.9
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 32.3
+        }
+      }
+    },
+    {
+      "id": "multistep-2",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 17.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 25.4
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 28.1
+        }
+      }
+    },
+    {
+      "id": "multistep-3",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 16.7
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.9
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.3
+        }
+      }
+    },
+    {
+      "id": "multistep-4",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.4
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 28.2
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 29.9
+        }
+      }
+    },
+    {
+      "id": "multistep-5",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.3
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 28.8
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 30.8
+        }
+      }
+    },
+    {
+      "id": "multistep-6",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 23.6
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 55.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 57.4
+        }
+      }
+    },
+    {
+      "id": "multistep-7",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 24.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 55.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 60.2
+        }
+      }
+    },
+    {
+      "id": "multistep-8",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 19.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 43.5
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 47.0
+        }
+      }
+    },
+    {
+      "id": "multistep-9",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 75.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 115.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 121.7
+        }
+      }
+    },
+    {
+      "id": "multistep-10",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 27.4
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 46.8
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 50.2
+        }
+      }
+    },
+    {
+      "id": "multistep-11",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 20.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 47.1
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 48.8
+        }
+      }
+    },
+    {
+      "id": "multistep-12",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.7
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 45.4
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 47.6
+        }
+      }
+    },
+    {
+      "id": "multistep-13",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 43.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 70.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 76.8
+        }
+      }
+    },
+    {
+      "id": "multistep-14",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 68.6
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 90.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 103.1
+        }
+      }
+    },
+    {
+      "id": "multistep-15",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 42.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 99.2
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 102.8
+        }
+      }
+    },
+    {
+      "id": "multistep-16",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 44.7
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 66.8
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 74.8
+        }
+      }
+    },
+    {
+      "id": "multistep-17",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 14.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.4
+        }
+      }
+    },
+    {
+      "id": "multistep-18",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.4
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 32.6
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 34.4
+        }
+      }
+    },
+    {
+      "id": "multistep-19",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 15.3
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 29.6
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 32.4
+        }
+      }
+    },
+    {
+      "id": "multistep-20",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 15.1
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 26.8
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 29.1
+        }
+      }
+    },
+    {
+      "id": "ambiguous-1",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "hedge",
+          "median_us": 9.4
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 4.0
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 8.6
+        }
+      }
+    },
+    {
+      "id": "ambiguous-2",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 43.9
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 18.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 13.9
+        }
+      }
+    },
+    {
+      "id": "ambiguous-3",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 18.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 5.2
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 5.9
+        }
+      }
+    },
+    {
+      "id": "ambiguous-4",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 29.1
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 14.1
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 16.5
+        }
+      }
+    },
+    {
+      "id": "ambiguous-5",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 20.7
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 5.2
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 8.3
+        }
+      }
+    },
+    {
+      "id": "ambiguous-6",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "hedge",
+          "median_us": 9.4
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 4.1
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 10.4
+        }
+      }
+    },
+    {
+      "id": "ambiguous-7",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 19.3
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 5.2
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 9.6
+        }
+      }
+    },
+    {
+      "id": "ambiguous-8",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 21.4
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 5.2
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 13.7
+        }
+      }
+    },
+    {
+      "id": "ambiguous-9",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 28.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 11.4
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 14.0
+        }
+      }
+    },
+    {
+      "id": "ambiguous-10",
+      "category": "ambiguous",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 21.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 16.1
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 18.1
+        }
+      }
+    },
+    {
+      "id": "ambiguous-11",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 45.1
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 17.3
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 30.8
+        }
+      }
+    },
+    {
+      "id": "ambiguous-12",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "hedge",
+          "median_us": 9.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 3.9
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 8.0
+        }
+      }
+    },
+    {
+      "id": "ambiguous-13",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 15.8
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 4.9
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 8.7
+        }
+      }
+    },
+    {
+      "id": "ambiguous-14",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "hedge",
+          "median_us": 9.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 3.9
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 8.3
+        }
+      }
+    },
+    {
+      "id": "ambiguous-15",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "hedge",
+          "median_us": 8.9
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 3.7
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 5.6
+        }
+      }
+    },
+    {
+      "id": "ambiguous-16",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.3
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 4.9
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 5.5
+        }
+      }
+    },
+    {
+      "id": "ambiguous-17",
+      "category": "ambiguous",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 17.7
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 14.9
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 16.8
+        }
+      }
+    },
+    {
+      "id": "ambiguous-18",
+      "category": "ambiguous",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 15.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 24.8
+        },
+        "C": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 27.6
+        }
+      }
+    },
+    {
+      "id": "ambiguous-19",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 15.7
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 5.2
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 9.0
+        }
+      }
+    },
+    {
+      "id": "ambiguous-20",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "hedge",
+          "median_us": 9.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 4.0
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 10.0
+        }
+      }
+    }
+  ],
+  "challenges": [
+    {
+      "id": "numeric-1",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.5
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.5
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 33.7
+        }
+      },
+      "case": 1
+    },
+    {
+      "id": "numeric-1",
+      "category": "numeric",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 28.0
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 39.5
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 40.3
+        }
+      },
+      "case": 2
+    },
+    {
+      "id": "numeric-2",
+      "category": "numeric",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.6
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.1
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 32.3
+        }
+      },
+      "case": 3
+    },
+    {
+      "id": "numeric-2",
+      "category": "numeric",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.8
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 31.3
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 33.3
+        }
+      },
+      "case": 4
+    },
+    {
+      "id": "factual-14",
+      "category": "factual",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 18.0
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 29.7
+        }
+      },
+      "case": 5
+    },
+    {
+      "id": "factual-4",
+      "category": "factual",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.5
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 27.6
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 29.8
+        }
+      },
+      "case": 6
+    },
+    {
+      "id": "factual-1",
+      "category": "factual",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 15.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 4.9
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 5.4
+        }
+      },
+      "case": 7
+    },
+    {
+      "id": "classification-1",
+      "category": "classification",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 22.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 24.3
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.5
+        }
+      },
+      "case": 8
+    },
+    {
+      "id": "classification-1",
+      "category": "classification",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 19.2
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 23.8
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 27.7
+        }
+      },
+      "case": 9
+    },
+    {
+      "id": "classification-1",
+      "category": "classification",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 22.7
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 27.1
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 29.8
+        }
+      },
+      "case": 10
+    },
+    {
+      "id": "multistep-1",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 18.4
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 30.1
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 31.9
+        }
+      },
+      "case": 11
+    },
+    {
+      "id": "multistep-1",
+      "category": "multistep",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 14.9
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 26.1
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 28.3
+        }
+      },
+      "case": 12
+    },
+    {
+      "id": "multistep-1",
+      "category": "multistep",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 24.7
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 30.9
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 33.3
+        }
+      },
+      "case": 13
+    },
+    {
+      "id": "ambiguous-1",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "hedge",
+          "median_us": 8.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 3.7
+        },
+        "C": {
+          "accepted": true,
+          "reason": "unanimous_abstention",
+          "median_us": 6.1
+        }
+      },
+      "case": 14
+    },
+    {
+      "id": "ambiguous-1",
+      "category": "ambiguous",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 14.8
+        },
+        "B": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 23.6
+        },
+        "C": {
+          "accepted": true,
+          "reason": "canonical_agreement",
+          "median_us": 25.9
+        }
+      },
+      "case": 15
+    },
+    {
+      "id": "ambiguous-2",
+      "category": "ambiguous",
+      "primary": "correct",
+      "decisions": {
+        "A": {
+          "accepted": false,
+          "reason": "disagree",
+          "median_us": 16.2
+        },
+        "B": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 5.3
+        },
+        "C": {
+          "accepted": false,
+          "reason": "uncertainty",
+          "median_us": 9.4
+        }
+      },
+      "case": 16
+    },
+    {
+      "id": "ambiguous-3",
+      "category": "ambiguous",
+      "primary": "incorrect",
+      "decisions": {
+        "A": {
+          "accepted": true,
+          "reason": "",
+          "median_us": 26.3
+        },
+        "B": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 35.0
+        },
+        "C": {
+          "accepted": false,
+          "reason": "unrecognized_form",
+          "median_us": 37.6
+        }
+      },
+      "case": 17
+    }
+  ]
+}

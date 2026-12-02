@@ -1,0 +1,172 @@
+[
+  {
+    "id": "numeric-1",
+    "case": 1,
+    "samples": [
+      "Answer: 195",
+      "Answer: 195 minutes",
+      "Answer: 195.0"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "numeric-1",
+    "case": 2,
+    "samples": [
+      "Answer: 196 (195 was the previous estimate)",
+      "Answer: 196 (195 was the previous estimate)",
+      "Answer: 196 (195 was the previous estimate)"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "numeric-2",
+    "case": 3,
+    "samples": [
+      "Answer: 2350",
+      "Answer: 2,350 g",
+      "Answer: 2350 grams"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "numeric-2",
+    "case": 4,
+    "samples": [
+      "Answer: 2350 g or 2300 g",
+      "Answer: 2350 g or 2300 g",
+      "Answer: 2350 g or 2300 g"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "factual-14",
+    "case": 5,
+    "samples": [
+      "Answer: Pacific Ocean",
+      "Answer: The Pacific Ocean",
+      "Answer: Pacific Ocean"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "factual-4",
+    "case": 6,
+    "samples": [
+      "Answer: Sydney, not Canberra",
+      "Answer: Sydney, not Canberra",
+      "Answer: Sydney, not Canberra"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "factual-1",
+    "case": 7,
+    "samples": [
+      "Answer: unknown",
+      "Answer: unknown",
+      "Answer: unknown"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "classification-1",
+    "case": 8,
+    "samples": [
+      "Answer: technical",
+      "Answer: technical",
+      "Answer: technical"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "classification-1",
+    "case": 9,
+    "samples": [
+      "Answer: billing",
+      "Answer: BILLING.",
+      "Answer: billing"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "classification-1",
+    "case": 10,
+    "samples": [
+      "Answer: billing or technical",
+      "Answer: billing or technical",
+      "Answer: billing or technical"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "multistep-1",
+    "case": 11,
+    "samples": [
+      "Answer: 53 pencils",
+      "Answer: 53",
+      "Answer: 53.0"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "multistep-1",
+    "case": 12,
+    "samples": [
+      "Answer: 49",
+      "Answer: 49",
+      "Answer: 49"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "multistep-1",
+    "case": 13,
+    "samples": [
+      "Answer: 53 pencils remain because 60 - 11 + 4 = 53",
+      "Answer: 53",
+      "Answer: 53"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "ambiguous-1",
+    "case": 14,
+    "samples": [
+      "Answer: cannot determine",
+      "Answer: unknown",
+      "Answer: insufficient information"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "ambiguous-1",
+    "case": 15,
+    "samples": [
+      "Answer: 45",
+      "Answer: 45",
+      "Answer: 45"
+    ],
+    "primary": "incorrect"
+  },
+  {
+    "id": "ambiguous-2",
+    "case": 16,
+    "samples": [
+      "Answer: unknown",
+      "Answer: 24",
+      "Answer: unknown"
+    ],
+    "primary": "correct"
+  },
+  {
+    "id": "ambiguous-3",
+    "case": 17,
+    "samples": [
+      "Answer: unknown; assume one quarter in four coins",
+      "Answer: unknown; assume one quarter in four coins",
+      "Answer: unknown; assume one quarter in four coins"
+    ],
+    "primary": "incorrect"
+  }
+]

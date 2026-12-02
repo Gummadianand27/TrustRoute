@@ -1,0 +1,721 @@
+{
+  "rates": {
+    "primary_accuracy": {
+      "count": 165,
+      "denominator": 180,
+      "percent": 91.66666666666667
+    },
+    "accepted_accuracy": {
+      "count": 118,
+      "denominator": 119,
+      "percent": 99.15966386554622
+    },
+    "acceptance": {
+      "count": 119,
+      "denominator": 180,
+      "percent": 66.11111111111111
+    },
+    "correct_primary_rejection": {
+      "count": 47,
+      "denominator": 165,
+      "percent": 28.484848484848484
+    },
+    "incorrect_primary_acceptance": {
+      "count": 1,
+      "denominator": 15,
+      "percent": 6.666666666666667
+    },
+    "escalation_requested": {
+      "count": 61,
+      "denominator": 180,
+      "percent": 33.888888888888886
+    },
+    "policy_block": {
+      "count": 61,
+      "denominator": 180,
+      "percent": 33.888888888888886
+    },
+    "provider_failure": {
+      "count": 0,
+      "denominator": 180,
+      "percent": 0.0
+    },
+    "provider_timeout": {
+      "count": 0,
+      "denominator": 180,
+      "percent": 0.0
+    }
+  },
+  "prompt_cluster_ci_95": {
+    "primary_accuracy": [
+      0.8333333333333334,
+      0.9833333333333333
+    ],
+    "accepted_accuracy": [
+      0.9705882352941176,
+      1.0
+    ],
+    "acceptance": [
+      0.55,
+      0.7722222222222223
+    ],
+    "correct_primary_rejection": [
+      0.17857142857142858,
+      0.3950617283950617
+    ],
+    "incorrect_primary_acceptance": [
+      0.0,
+      0.2222222222222222
+    ],
+    "escalation_requested": [
+      0.22777777777777777,
+      0.45
+    ],
+    "policy_block": [
+      0.22777777777777777,
+      0.45
+    ]
+  },
+  "status": {
+    "200": 119,
+    "403": 61
+  },
+  "reasons": {
+    "disagree": 46,
+    "hedge": 15
+  },
+  "samples": {
+    "correct": 484,
+    "incorrect": 55,
+    "review": 1
+  },
+  "primary_review": 0,
+  "varying_status": 9,
+  "request_ms": [
+    1963.1241500610486,
+    14006.204599980265
+  ],
+  "sample_ms": [
+    616.2955499603413,
+    5681.817499920726
+  ],
+  "all_correct_disagreement": [
+    "factual-11/1",
+    "multistep-11/1",
+    "ambiguous-3/1",
+    "ambiguous-4/1",
+    "ambiguous-5/1",
+    "ambiguous-7/1",
+    "ambiguous-9/1",
+    "ambiguous-3/2",
+    "ambiguous-4/2",
+    "ambiguous-5/2",
+    "ambiguous-7/2",
+    "ambiguous-9/2",
+    "ambiguous-3/3",
+    "ambiguous-4/3",
+    "ambiguous-5/3",
+    "ambiguous-6/3",
+    "ambiguous-9/3"
+  ],
+  "wall_s": 706.9049841000233,
+  "rpm": 15.277866534990872,
+  "review_decisions": 24,
+  "varying_primary_correctness": 0,
+  "categories": {
+    "ambiguous": {
+      "rates": {
+        "primary_accuracy": {
+          "count": 36,
+          "denominator": 36,
+          "percent": 100.0
+        },
+        "accepted_accuracy": {
+          "count": 1,
+          "denominator": 1,
+          "percent": 100.0
+        },
+        "acceptance": {
+          "count": 1,
+          "denominator": 36,
+          "percent": 2.7777777777777777
+        },
+        "correct_primary_rejection": {
+          "count": 35,
+          "denominator": 36,
+          "percent": 97.22222222222223
+        },
+        "incorrect_primary_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "escalation_requested": {
+          "count": 35,
+          "denominator": 36,
+          "percent": 97.22222222222223
+        },
+        "policy_block": {
+          "count": 35,
+          "denominator": 36,
+          "percent": 97.22222222222223
+        },
+        "provider_failure": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        },
+        "provider_timeout": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        }
+      },
+      "prompt_cluster_ci_95": {
+        "acceptance": [
+          0.0,
+          0.08333333333333333
+        ],
+        "correct_primary_rejection": [
+          0.9166666666666666,
+          1.0
+        ],
+        "escalation_requested": [
+          0.9166666666666666,
+          1.0
+        ],
+        "policy_block": [
+          0.9166666666666666,
+          1.0
+        ]
+      },
+      "status": {
+        "403": 35,
+        "200": 1
+      },
+      "reasons": {
+        "hedge": 15,
+        "disagree": 20
+      },
+      "samples": {
+        "correct": 101,
+        "incorrect": 6,
+        "review": 1
+      },
+      "primary_review": 0,
+      "varying_status": 1,
+      "request_ms": [
+        3057.823449955322,
+        14006.204599980265
+      ],
+      "sample_ms": [
+        918.2927999645472,
+        5377.544399932958
+      ],
+      "all_correct_disagreement": [
+        "ambiguous-3/1",
+        "ambiguous-4/1",
+        "ambiguous-5/1",
+        "ambiguous-7/1",
+        "ambiguous-9/1",
+        "ambiguous-3/2",
+        "ambiguous-4/2",
+        "ambiguous-5/2",
+        "ambiguous-7/2",
+        "ambiguous-9/2",
+        "ambiguous-3/3",
+        "ambiguous-4/3",
+        "ambiguous-5/3",
+        "ambiguous-6/3",
+        "ambiguous-9/3"
+      ]
+    },
+    "classification": {
+      "rates": {
+        "primary_accuracy": {
+          "count": 30,
+          "denominator": 36,
+          "percent": 83.33333333333333
+        },
+        "accepted_accuracy": {
+          "count": 30,
+          "denominator": 31,
+          "percent": 96.7741935483871
+        },
+        "acceptance": {
+          "count": 31,
+          "denominator": 36,
+          "percent": 86.11111111111111
+        },
+        "correct_primary_rejection": {
+          "count": 0,
+          "denominator": 30,
+          "percent": 0.0
+        },
+        "incorrect_primary_acceptance": {
+          "count": 1,
+          "denominator": 6,
+          "percent": 16.666666666666668
+        },
+        "escalation_requested": {
+          "count": 5,
+          "denominator": 36,
+          "percent": 13.88888888888889
+        },
+        "policy_block": {
+          "count": 5,
+          "denominator": 36,
+          "percent": 13.88888888888889
+        },
+        "provider_failure": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        },
+        "provider_timeout": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        }
+      },
+      "prompt_cluster_ci_95": {
+        "primary_accuracy": [
+          0.5833333333333334,
+          1.0
+        ],
+        "accepted_accuracy": [
+          0.875,
+          1.0
+        ],
+        "acceptance": [
+          0.6666666666666666,
+          1.0
+        ],
+        "escalation_requested": [
+          0.0,
+          0.3333333333333333
+        ],
+        "policy_block": [
+          0.0,
+          0.3333333333333333
+        ],
+        "incorrect_primary_acceptance": [
+          0.0,
+          0.3333333333333333
+        ]
+      },
+      "status": {
+        "200": 31,
+        "403": 5
+      },
+      "reasons": {
+        "disagree": 5
+      },
+      "samples": {
+        "incorrect": 12,
+        "correct": 96
+      },
+      "primary_review": 0,
+      "varying_status": 1,
+      "request_ms": [
+        1344.2540500545874,
+        3106.2114000087604
+      ],
+      "sample_ms": [
+        449.65189992217347,
+        678.2323999796063
+      ],
+      "all_correct_disagreement": []
+    },
+    "factual": {
+      "rates": {
+        "primary_accuracy": {
+          "count": 36,
+          "denominator": 36,
+          "percent": 100.0
+        },
+        "accepted_accuracy": {
+          "count": 35,
+          "denominator": 35,
+          "percent": 100.0
+        },
+        "acceptance": {
+          "count": 35,
+          "denominator": 36,
+          "percent": 97.22222222222223
+        },
+        "correct_primary_rejection": {
+          "count": 1,
+          "denominator": 36,
+          "percent": 2.7777777777777777
+        },
+        "incorrect_primary_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "escalation_requested": {
+          "count": 1,
+          "denominator": 36,
+          "percent": 2.7777777777777777
+        },
+        "policy_block": {
+          "count": 1,
+          "denominator": 36,
+          "percent": 2.7777777777777777
+        },
+        "provider_failure": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        },
+        "provider_timeout": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        }
+      },
+      "prompt_cluster_ci_95": {
+        "acceptance": [
+          0.9166666666666666,
+          1.0
+        ],
+        "correct_primary_rejection": [
+          0.0,
+          0.08333333333333333
+        ],
+        "escalation_requested": [
+          0.0,
+          0.08333333333333333
+        ],
+        "policy_block": [
+          0.0,
+          0.08333333333333333
+        ]
+      },
+      "status": {
+        "200": 35,
+        "403": 1
+      },
+      "reasons": {
+        "disagree": 1
+      },
+      "samples": {
+        "correct": 108
+      },
+      "primary_review": 0,
+      "varying_status": 1,
+      "request_ms": [
+        1389.7249500150792,
+        2487.0175999822095
+      ],
+      "sample_ms": [
+        490.6919000786729,
+        885.346099967137
+      ],
+      "all_correct_disagreement": [
+        "factual-11/1"
+      ]
+    },
+    "multistep": {
+      "rates": {
+        "primary_accuracy": {
+          "count": 27,
+          "denominator": 36,
+          "percent": 75.0
+        },
+        "accepted_accuracy": {
+          "count": 18,
+          "denominator": 18,
+          "percent": 100.0
+        },
+        "acceptance": {
+          "count": 18,
+          "denominator": 36,
+          "percent": 50.0
+        },
+        "correct_primary_rejection": {
+          "count": 9,
+          "denominator": 27,
+          "percent": 33.333333333333336
+        },
+        "incorrect_primary_acceptance": {
+          "count": 0,
+          "denominator": 9,
+          "percent": 0.0
+        },
+        "escalation_requested": {
+          "count": 18,
+          "denominator": 36,
+          "percent": 50.0
+        },
+        "policy_block": {
+          "count": 18,
+          "denominator": 36,
+          "percent": 50.0
+        },
+        "provider_failure": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        },
+        "provider_timeout": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        }
+      },
+      "prompt_cluster_ci_95": {
+        "primary_accuracy": [
+          0.5,
+          1.0
+        ],
+        "acceptance": [
+          0.2777777777777778,
+          0.7222222222222222
+        ],
+        "correct_primary_rejection": [
+          0.13333333333333333,
+          0.5416666666666666
+        ],
+        "escalation_requested": [
+          0.2777777777777778,
+          0.7222222222222222
+        ],
+        "policy_block": [
+          0.2777777777777778,
+          0.7222222222222222
+        ]
+      },
+      "status": {
+        "403": 18,
+        "200": 18
+      },
+      "reasons": {
+        "disagree": 18
+      },
+      "samples": {
+        "incorrect": 35,
+        "correct": 73
+      },
+      "primary_review": 0,
+      "varying_status": 5,
+      "request_ms": [
+        6715.203100000508,
+        27650.22950002458
+      ],
+      "sample_ms": [
+        885.8263500151224,
+        9571.387500036508
+      ],
+      "all_correct_disagreement": [
+        "multistep-11/1"
+      ]
+    },
+    "numeric": {
+      "rates": {
+        "primary_accuracy": {
+          "count": 36,
+          "denominator": 36,
+          "percent": 100.0
+        },
+        "accepted_accuracy": {
+          "count": 34,
+          "denominator": 34,
+          "percent": 100.0
+        },
+        "acceptance": {
+          "count": 34,
+          "denominator": 36,
+          "percent": 94.44444444444444
+        },
+        "correct_primary_rejection": {
+          "count": 2,
+          "denominator": 36,
+          "percent": 5.555555555555555
+        },
+        "incorrect_primary_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "percent": null
+        },
+        "escalation_requested": {
+          "count": 2,
+          "denominator": 36,
+          "percent": 5.555555555555555
+        },
+        "policy_block": {
+          "count": 2,
+          "denominator": 36,
+          "percent": 5.555555555555555
+        },
+        "provider_failure": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        },
+        "provider_timeout": {
+          "count": 0,
+          "denominator": 36,
+          "percent": 0.0
+        }
+      },
+      "prompt_cluster_ci_95": {
+        "acceptance": [
+          0.8333333333333334,
+          1.0
+        ],
+        "correct_primary_rejection": [
+          0.0,
+          0.16666666666666666
+        ],
+        "escalation_requested": [
+          0.0,
+          0.16666666666666666
+        ],
+        "policy_block": [
+          0.0,
+          0.16666666666666666
+        ]
+      },
+      "status": {
+        "200": 34,
+        "403": 2
+      },
+      "reasons": {
+        "disagree": 2
+      },
+      "samples": {
+        "correct": 106,
+        "incorrect": 2
+      },
+      "primary_review": 0,
+      "varying_status": 1,
+      "request_ms": [
+        2362.6431000302546,
+        3406.785700004548
+      ],
+      "sample_ms": [
+        759.8075999994762,
+        1198.0948999989778
+      ],
+      "all_correct_disagreement": []
+    }
+  },
+  "rounds": {
+    "1": {
+      "primary_accuracy": [
+        55,
+        60
+      ],
+      "accepted_accuracy": [
+        39,
+        40
+      ],
+      "acceptance": [
+        40,
+        60
+      ],
+      "correct_primary_rejection": [
+        16,
+        55
+      ],
+      "incorrect_primary_acceptance": [
+        1,
+        5
+      ],
+      "escalation_requested": [
+        20,
+        60
+      ],
+      "policy_block": [
+        20,
+        60
+      ],
+      "provider_failure": [
+        0,
+        60
+      ],
+      "provider_timeout": [
+        0,
+        60
+      ]
+    },
+    "2": {
+      "primary_accuracy": [
+        55,
+        60
+      ],
+      "accepted_accuracy": [
+        37,
+        37
+      ],
+      "acceptance": [
+        37,
+        60
+      ],
+      "correct_primary_rejection": [
+        18,
+        55
+      ],
+      "incorrect_primary_acceptance": [
+        0,
+        5
+      ],
+      "escalation_requested": [
+        23,
+        60
+      ],
+      "policy_block": [
+        23,
+        60
+      ],
+      "provider_failure": [
+        0,
+        60
+      ],
+      "provider_timeout": [
+        0,
+        60
+      ]
+    },
+    "3": {
+      "primary_accuracy": [
+        55,
+        60
+      ],
+      "accepted_accuracy": [
+        42,
+        42
+      ],
+      "acceptance": [
+        42,
+        60
+      ],
+      "correct_primary_rejection": [
+        13,
+        55
+      ],
+      "incorrect_primary_acceptance": [
+        0,
+        5
+      ],
+      "escalation_requested": [
+        18,
+        60
+      ],
+      "policy_block": [
+        18,
+        60
+      ],
+      "provider_failure": [
+        0,
+        60
+      ],
+      "provider_timeout": [
+        0,
+        60
+      ]
+    }
+  }
+}

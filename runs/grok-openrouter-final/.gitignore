@@ -1,0 +1,13 @@
+.env
+output/new-run/
+.venv/
+__pycache__/
+*.pyc
+output/cache.sqlite*
+data/_gsm8k_test.jsonl
+tmp/
+.tools/
+*.egg-info/
+build/
+dist/
+output/.matplotlib/

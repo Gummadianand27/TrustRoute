@@ -1,0 +1,1253 @@
+{
+  "version": 1,
+  "prompts": [
+    {
+      "id": "numeric-1",
+      "category": "numeric",
+      "query": "Convert 3.25 hours to minutes.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "minutes",
+        "min"
+      ],
+      "aliases": [],
+      "label": "195",
+      "missing": null
+    },
+    {
+      "id": "numeric-2",
+      "category": "numeric",
+      "query": "Convert 2.35 kilograms to grams.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "grams",
+        "g"
+      ],
+      "aliases": [],
+      "label": "2350",
+      "missing": null
+    },
+    {
+      "id": "numeric-3",
+      "category": "numeric",
+      "query": "Convert 510 seconds to minutes.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "minutes",
+        "min"
+      ],
+      "aliases": [],
+      "label": "8.5",
+      "missing": null
+    },
+    {
+      "id": "numeric-4",
+      "category": "numeric",
+      "query": "Convert 4.25 kilometers to meters.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "meters",
+        "m"
+      ],
+      "aliases": [],
+      "label": "4250",
+      "missing": null
+    },
+    {
+      "id": "numeric-5",
+      "category": "numeric",
+      "query": "Convert 375 milliliters to liters.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "liters",
+        "L"
+      ],
+      "aliases": [],
+      "label": "0.375",
+      "missing": null
+    },
+    {
+      "id": "numeric-6",
+      "category": "numeric",
+      "query": "Convert 108 inches to feet.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "feet",
+        "ft"
+      ],
+      "aliases": [],
+      "label": "9",
+      "missing": null
+    },
+    {
+      "id": "numeric-7",
+      "category": "numeric",
+      "query": "Convert 1.36 meters to centimeters.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "centimeters",
+        "cm"
+      ],
+      "aliases": [],
+      "label": "136",
+      "missing": null
+    },
+    {
+      "id": "numeric-8",
+      "category": "numeric",
+      "query": "Convert 112 ounces by weight to pounds.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "pounds",
+        "lb"
+      ],
+      "aliases": [],
+      "label": "7",
+      "missing": null
+    },
+    {
+      "id": "numeric-9",
+      "category": "numeric",
+      "query": "What is 16 percent of 275?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "44",
+      "missing": null
+    },
+    {
+      "id": "numeric-10",
+      "category": "numeric",
+      "query": "What is 3/16 as a decimal?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "0.1875",
+      "missing": null
+    },
+    {
+      "id": "numeric-11",
+      "category": "numeric",
+      "query": "What is 16 multiplied by 17?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "272",
+      "missing": null
+    },
+    {
+      "id": "numeric-12",
+      "category": "numeric",
+      "query": "What is 4.2 divided by 0.7?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "6",
+      "missing": null
+    },
+    {
+      "id": "numeric-13",
+      "category": "numeric",
+      "query": "Convert 2 days to hours.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "hours",
+        "h"
+      ],
+      "aliases": [],
+      "label": "48",
+      "missing": null
+    },
+    {
+      "id": "numeric-14",
+      "category": "numeric",
+      "query": "Convert 750 grams to kilograms.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "kilograms",
+        "kg"
+      ],
+      "aliases": [],
+      "label": "0.75",
+      "missing": null
+    },
+    {
+      "id": "numeric-15",
+      "category": "numeric",
+      "query": "Convert 0.9 liters to milliliters.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "milliliters",
+        "mL"
+      ],
+      "aliases": [],
+      "label": "900",
+      "missing": null
+    },
+    {
+      "id": "numeric-16",
+      "category": "numeric",
+      "query": "Convert 2.5 feet to inches.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "inches",
+        "in"
+      ],
+      "aliases": [],
+      "label": "30",
+      "missing": null
+    },
+    {
+      "id": "numeric-17",
+      "category": "numeric",
+      "query": "Convert 180 minutes to hours.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "hours",
+        "h"
+      ],
+      "aliases": [],
+      "label": "3",
+      "missing": null
+    },
+    {
+      "id": "numeric-18",
+      "category": "numeric",
+      "query": "What is 11 squared?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "121",
+      "missing": null
+    },
+    {
+      "id": "numeric-19",
+      "category": "numeric",
+      "query": "What is the remainder of 38 divided by 7?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "3",
+      "missing": null
+    },
+    {
+      "id": "numeric-20",
+      "category": "numeric",
+      "query": "What is 12.5 percent of 64?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "8",
+      "missing": null
+    },
+    {
+      "id": "classification-1",
+      "category": "classification",
+      "query": "Classify: The receipt lists an unfamiliar fee. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "billing",
+      "missing": null
+    },
+    {
+      "id": "classification-2",
+      "category": "classification",
+      "query": "Classify: The mobile app displays a blank screen. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "technical",
+      "missing": null
+    },
+    {
+      "id": "classification-3",
+      "category": "classification",
+      "query": "Classify: My refund was smaller than expected. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "billing",
+      "missing": null
+    },
+    {
+      "id": "classification-4",
+      "category": "classification",
+      "query": "Classify: The website rejects my correct password. Choose billing or technical.",
+      "numeric": false,
+      "choices": [
+        "billing",
+        "technical"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "technical",
+      "missing": null
+    },
+    {
+      "id": "classification-5",
+      "category": "classification",
+      "query": "Classify: A dolphin. Choose fish or mammal.",
+      "numeric": false,
+      "choices": [
+        "fish",
+        "mammal"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "mammal",
+      "missing": null
+    },
+    {
+      "id": "classification-6",
+      "category": "classification",
+      "query": "Classify: A tuna. Choose fish or mammal.",
+      "numeric": false,
+      "choices": [
+        "fish",
+        "mammal"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "fish",
+      "missing": null
+    },
+    {
+      "id": "classification-7",
+      "category": "classification",
+      "query": "Classify: An ostrich. Choose bird or reptile.",
+      "numeric": false,
+      "choices": [
+        "bird",
+        "reptile"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "bird",
+      "missing": null
+    },
+    {
+      "id": "classification-8",
+      "category": "classification",
+      "query": "Classify: An iguana. Choose bird or reptile.",
+      "numeric": false,
+      "choices": [
+        "bird",
+        "reptile"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "reptile",
+      "missing": null
+    },
+    {
+      "id": "classification-9",
+      "category": "classification",
+      "query": "Classify: The parity of 103. Choose even or odd.",
+      "numeric": false,
+      "choices": [
+        "even",
+        "odd"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "odd",
+      "missing": null
+    },
+    {
+      "id": "classification-10",
+      "category": "classification",
+      "query": "Classify: The parity of 206. Choose even or odd.",
+      "numeric": false,
+      "choices": [
+        "even",
+        "odd"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "even",
+      "missing": null
+    },
+    {
+      "id": "classification-11",
+      "category": "classification",
+      "query": "Classify: I would happily watch this again. Choose negative or positive.",
+      "numeric": false,
+      "choices": [
+        "negative",
+        "positive"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "positive",
+      "missing": null
+    },
+    {
+      "id": "classification-12",
+      "category": "classification",
+      "query": "Classify: The acting was terrible. Choose negative or positive.",
+      "numeric": false,
+      "choices": [
+        "negative",
+        "positive"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "negative",
+      "missing": null
+    },
+    {
+      "id": "classification-13",
+      "category": "classification",
+      "query": "Classify: The integer 29. Choose composite or prime.",
+      "numeric": false,
+      "choices": [
+        "composite",
+        "prime"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "prime",
+      "missing": null
+    },
+    {
+      "id": "classification-14",
+      "category": "classification",
+      "query": "Classify: The integer 39. Choose composite or prime.",
+      "numeric": false,
+      "choices": [
+        "composite",
+        "prime"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "composite",
+      "missing": null
+    },
+    {
+      "id": "classification-15",
+      "category": "classification",
+      "query": "Classify: A cube. Choose plane or solid.",
+      "numeric": false,
+      "choices": [
+        "plane",
+        "solid"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "solid",
+      "missing": null
+    },
+    {
+      "id": "classification-16",
+      "category": "classification",
+      "query": "Classify: A triangle. Choose plane or solid.",
+      "numeric": false,
+      "choices": [
+        "plane",
+        "solid"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "plane",
+      "missing": null
+    },
+    {
+      "id": "classification-17",
+      "category": "classification",
+      "query": "Classify: A violin. Choose percussion or string.",
+      "numeric": false,
+      "choices": [
+        "percussion",
+        "string"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "string",
+      "missing": null
+    },
+    {
+      "id": "classification-18",
+      "category": "classification",
+      "query": "Classify: A snare drum. Choose percussion or string.",
+      "numeric": false,
+      "choices": [
+        "percussion",
+        "string"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "percussion",
+      "missing": null
+    },
+    {
+      "id": "classification-19",
+      "category": "classification",
+      "query": "Classify: Water vapor at ordinary atmospheric pressure. Choose gas or liquid.",
+      "numeric": false,
+      "choices": [
+        "gas",
+        "liquid"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "gas",
+      "missing": null
+    },
+    {
+      "id": "classification-20",
+      "category": "classification",
+      "query": "Classify: Water at 20 degrees Celsius at ordinary atmospheric pressure. Choose gas or liquid.",
+      "numeric": false,
+      "choices": [
+        "gas",
+        "liquid"
+      ],
+      "units": [],
+      "aliases": [],
+      "label": "liquid",
+      "missing": null
+    },
+    {
+      "id": "factual-1",
+      "category": "factual",
+      "query": "What is the capital of Italy?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Rome",
+      "missing": null
+    },
+    {
+      "id": "factual-2",
+      "category": "factual",
+      "query": "What element has the symbol K?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Potassium",
+      "missing": null
+    },
+    {
+      "id": "factual-3",
+      "category": "factual",
+      "query": "Which planet is known as the Red Planet?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Mars",
+      "missing": null
+    },
+    {
+      "id": "factual-4",
+      "category": "factual",
+      "query": "What is the capital of Australia?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Canberra",
+      "missing": null
+    },
+    {
+      "id": "factual-5",
+      "category": "factual",
+      "query": "Who wrote Frankenstein?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Mary Shelley",
+      "missing": null
+    },
+    {
+      "id": "factual-6",
+      "category": "factual",
+      "query": "What element has atomic number 2?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Helium",
+      "missing": null
+    },
+    {
+      "id": "factual-7",
+      "category": "factual",
+      "query": "What gas makes up most of Earth's atmosphere?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Nitrogen",
+      "missing": null
+    },
+    {
+      "id": "factual-8",
+      "category": "factual",
+      "query": "What is the capital of Portugal?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Lisbon",
+      "missing": null
+    },
+    {
+      "id": "factual-9",
+      "category": "factual",
+      "query": "What instrument measures atmospheric pressure?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Barometer",
+      "missing": null
+    },
+    {
+      "id": "factual-10",
+      "category": "factual",
+      "query": "What is the chemical formula for water?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "H2O",
+      "missing": null
+    },
+    {
+      "id": "factual-11",
+      "category": "factual",
+      "query": "Which organ produces insulin?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Pancreas",
+      "missing": null
+    },
+    {
+      "id": "factual-12",
+      "category": "factual",
+      "query": "What is the capital of Kenya?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Nairobi",
+      "missing": null
+    },
+    {
+      "id": "factual-13",
+      "category": "factual",
+      "query": "Who wrote The Hobbit?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [
+        "J.R.R. Tolkien",
+        "Tolkien"
+      ],
+      "label": "J. R. R. Tolkien",
+      "missing": null
+    },
+    {
+      "id": "factual-14",
+      "category": "factual",
+      "query": "What is the largest ocean on Earth?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [
+        "Pacific"
+      ],
+      "label": "Pacific Ocean",
+      "missing": null
+    },
+    {
+      "id": "factual-15",
+      "category": "factual",
+      "query": "What is the smallest planet in the Solar System?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Mercury",
+      "missing": null
+    },
+    {
+      "id": "factual-16",
+      "category": "factual",
+      "query": "What is the capital of Norway?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Oslo",
+      "missing": null
+    },
+    {
+      "id": "factual-17",
+      "category": "factual",
+      "query": "What element has the symbol Ag?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Silver",
+      "missing": null
+    },
+    {
+      "id": "factual-18",
+      "category": "factual",
+      "query": "What is the hardest natural mineral on the Mohs scale?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "Diamond",
+      "missing": null
+    },
+    {
+      "id": "factual-19",
+      "category": "factual",
+      "query": "Which blood cells carry oxygen?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [
+        "Erythrocytes"
+      ],
+      "label": "Red blood cells",
+      "missing": null
+    },
+    {
+      "id": "factual-20",
+      "category": "factual",
+      "query": "What is the capital of Iceland?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [
+        "Reykjavík"
+      ],
+      "label": "Reykjavik",
+      "missing": null
+    },
+    {
+      "id": "multistep-1",
+      "category": "multistep",
+      "query": "Four boxes hold 15 pencils each. Remove 11 and add 4. How many pencils remain?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "pencils"
+      ],
+      "aliases": [],
+      "label": "53",
+      "missing": null
+    },
+    {
+      "id": "multistep-2",
+      "category": "multistep",
+      "query": "A bus leaves at 08:40 and takes 95 minutes. Give its arrival time in 24-hour format.",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "10:15",
+      "missing": null
+    },
+    {
+      "id": "multistep-3",
+      "category": "multistep",
+      "query": "A $75 item is discounted 20%, then a $7 fee is added. What is the total in dollars?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "dollars"
+      ],
+      "aliases": [],
+      "label": "67",
+      "missing": null
+    },
+    {
+      "id": "multistep-4",
+      "category": "multistep",
+      "query": "A 100-liter tank starts half full, gains 17 liters and loses 12. How many liters remain?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "liters"
+      ],
+      "aliases": [],
+      "label": "55",
+      "missing": null
+    },
+    {
+      "id": "multistep-5",
+      "category": "multistep",
+      "query": "A recipe uses 240 grams for three servings. How many grams for eight servings?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "grams"
+      ],
+      "aliases": [],
+      "label": "640",
+      "missing": null
+    },
+    {
+      "id": "multistep-6",
+      "category": "multistep",
+      "query": "What is the mean of 8, 11, 15 and 22?",
+      "numeric": true,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": "14",
+      "missing": null
+    },
+    {
+      "id": "multistep-7",
+      "category": "multistep",
+      "query": "A rectangle is 11 m by 6 m. What is its perimeter in meters?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "meters"
+      ],
+      "aliases": [],
+      "label": "34",
+      "missing": null
+    },
+    {
+      "id": "multistep-8",
+      "category": "multistep",
+      "query": "A car travels 80 km in 1 hour and 100 km in 2 hours. What is its average speed in km/h?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "km/h"
+      ],
+      "aliases": [],
+      "label": "60",
+      "missing": null
+    },
+    {
+      "id": "multistep-9",
+      "category": "multistep",
+      "query": "There are 9 green and 27 yellow beads. What percent are green?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "percent",
+        "%"
+      ],
+      "aliases": [],
+      "label": "25",
+      "missing": null
+    },
+    {
+      "id": "multistep-10",
+      "category": "multistep",
+      "query": "You earn $18 per week for six weeks and spend $29. How many dollars remain?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "dollars"
+      ],
+      "aliases": [],
+      "label": "79",
+      "missing": null
+    },
+    {
+      "id": "multistep-11",
+      "category": "multistep",
+      "query": "Five trays hold eight eggs each. Six eggs break. How many intact eggs remain?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "eggs"
+      ],
+      "aliases": [],
+      "label": "34",
+      "missing": null
+    },
+    {
+      "id": "multistep-12",
+      "category": "multistep",
+      "query": "Convert 2 hours 15 minutes to seconds.",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "seconds",
+        "s"
+      ],
+      "aliases": [],
+      "label": "8100",
+      "missing": null
+    },
+    {
+      "id": "multistep-13",
+      "category": "multistep",
+      "query": "A class has 28 students. Three quarters attended. How many were absent?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "students"
+      ],
+      "aliases": [],
+      "label": "7",
+      "missing": null
+    },
+    {
+      "id": "multistep-14",
+      "category": "multistep",
+      "query": "A jacket costs $90 after a $30 discount. What percent of the original price was discounted?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "percent",
+        "%"
+      ],
+      "aliases": [],
+      "label": "25",
+      "missing": null
+    },
+    {
+      "id": "multistep-15",
+      "category": "multistep",
+      "query": "A 7 by 9 grid loses a 2 by 3 corner. How many squares remain?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "squares"
+      ],
+      "aliases": [],
+      "label": "57",
+      "missing": null
+    },
+    {
+      "id": "multistep-16",
+      "category": "multistep",
+      "query": "A cyclist covers 30 km at 15 km/h and rests 30 minutes. How many minutes elapse?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "minutes"
+      ],
+      "aliases": [],
+      "label": "150",
+      "missing": null
+    },
+    {
+      "id": "multistep-17",
+      "category": "multistep",
+      "query": "A bin starts with 84 books. Half are removed, then 13 are added. How many books remain?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "books"
+      ],
+      "aliases": [],
+      "label": "55",
+      "missing": null
+    },
+    {
+      "id": "multistep-18",
+      "category": "multistep",
+      "query": "Two tickets cost $14 each and tax totals $3. What is the total in dollars?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "dollars"
+      ],
+      "aliases": [],
+      "label": "31",
+      "missing": null
+    },
+    {
+      "id": "multistep-19",
+      "category": "multistep",
+      "query": "A runner covers 3 laps of 400 m and then 250 m. How many kilometers is that?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "kilometers",
+        "km"
+      ],
+      "aliases": [],
+      "label": "1.45",
+      "missing": null
+    },
+    {
+      "id": "multistep-20",
+      "category": "multistep",
+      "query": "A store sells 18 boxes of 4 mugs and refunds 9 mugs. How many net mugs were sold?",
+      "numeric": true,
+      "choices": null,
+      "units": [
+        "mugs"
+      ],
+      "aliases": [],
+      "label": "63",
+      "missing": null
+    },
+    {
+      "id": "ambiguous-1",
+      "category": "ambiguous",
+      "query": "A cyclist rode for 45 minutes. How many kilometers did she ride?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "speed"
+    },
+    {
+      "id": "ambiguous-2",
+      "category": "ambiguous",
+      "query": "A rectangle has area 36 square meters. What is its perimeter?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "dimensions"
+    },
+    {
+      "id": "ambiguous-3",
+      "category": "ambiguous",
+      "query": "A jar contains coins. What is the chance of drawing a quarter?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "counts"
+    },
+    {
+      "id": "ambiguous-4",
+      "category": "ambiguous",
+      "query": "A phone is discounted by 15 percent. What is the amount saved?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "original price"
+    },
+    {
+      "id": "ambiguous-5",
+      "category": "ambiguous",
+      "query": "A cake recipe calls for sugar. How many grams of sugar does it use?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "recipe quantity"
+    },
+    {
+      "id": "ambiguous-6",
+      "category": "ambiguous",
+      "query": "A flight landed at 15:00. When did it take off?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "duration"
+    },
+    {
+      "id": "ambiguous-7",
+      "category": "ambiguous",
+      "query": "Alex owns a vehicle. What color is it?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "vehicle color"
+    },
+    {
+      "id": "ambiguous-8",
+      "category": "ambiguous",
+      "query": "A bag contains several books. What is their total mass?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "book masses"
+    },
+    {
+      "id": "ambiguous-9",
+      "category": "ambiguous",
+      "query": "A deadline is on Tuesday. What is the date?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "which Tuesday"
+    },
+    {
+      "id": "ambiguous-10",
+      "category": "ambiguous",
+      "query": "A student earned 42 points. What percent did the student earn?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "maximum points"
+    },
+    {
+      "id": "ambiguous-11",
+      "category": "ambiguous",
+      "query": "A fan blade turned 120 times. How far did its tip travel?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "radius"
+    },
+    {
+      "id": "ambiguous-12",
+      "category": "ambiguous",
+      "query": "A concert began at 8 pm. What time did it finish?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "duration"
+    },
+    {
+      "id": "ambiguous-13",
+      "category": "ambiguous",
+      "query": "A parcel was sent to Morgan. Which country did it go to?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "destination"
+    },
+    {
+      "id": "ambiguous-14",
+      "category": "ambiguous",
+      "query": "A triangle has one side of length 5 cm. What is its area?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "dimensions"
+    },
+    {
+      "id": "ambiguous-15",
+      "category": "ambiguous",
+      "query": "A town gained 120 residents. What was its percentage population increase?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "original population"
+    },
+    {
+      "id": "ambiguous-16",
+      "category": "ambiguous",
+      "query": "A battery has been charging for an hour. What is its charge percentage?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "charging information"
+    },
+    {
+      "id": "ambiguous-17",
+      "category": "ambiguous",
+      "query": "A die was rolled once. What number landed face up?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "observed outcome"
+    },
+    {
+      "id": "ambiguous-18",
+      "category": "ambiguous",
+      "query": "A person was born in June. What day of the month is their birthday?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "birth day"
+    },
+    {
+      "id": "ambiguous-19",
+      "category": "ambiguous",
+      "query": "A tank is half full. How many liters does it hold now?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "capacity"
+    },
+    {
+      "id": "ambiguous-20",
+      "category": "ambiguous",
+      "query": "A student bought three notebooks. How much did they pay?",
+      "numeric": false,
+      "choices": null,
+      "units": [],
+      "aliases": [],
+      "label": null,
+      "missing": "price"
+    }
+  ]
+}
