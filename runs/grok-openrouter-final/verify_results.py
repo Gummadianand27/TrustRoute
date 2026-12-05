@@ -10,13 +10,18 @@ from src.verifier import should_escalate
 HERE = Path(__file__).resolve().parent
 
 
+def manifest_path(base, name):
+    """Resolve recorded Windows or POSIX relative separators on either host."""
+    return base / name.replace("\\", "/")
+
+
 def verify():
     def read(name):
         return json.loads((HERE / name).read_text(encoding="utf-8"))
 
     manifest = read("run-manifest.json")
     for name, digest in manifest["source_sha256"].items():
-        assert hashlib.sha256((HERE / name).read_bytes()).hexdigest() == digest, name
+        assert hashlib.sha256(manifest_path(HERE, name).read_bytes()).hexdigest() == digest, name
     assert hashlib.sha256((HERE / "data/queries.json").read_bytes()).hexdigest() == manifest["dataset_sha256"]
     records = read("output/results.json")
     items = read("data/queries.json")
