@@ -1,5 +1,7 @@
 # TrustRoute
 
+[![Offline CI](https://github.com/Gummadianand27/TrustRoute/actions/workflows/ci.yml/badge.svg)](https://github.com/Gummadianand27/TrustRoute/actions/workflows/ci.yml)
+
 TrustRoute is a local-first AI inference gateway. It runs Qwen through Ollama, verifies the local answer, and checks application privacy policy before hosted escalation.
 
 | Evaluation | Result |
@@ -10,6 +12,10 @@ TrustRoute is a local-first AI inference gateway. It runs Qwen through Ollama, v
 | Held-out experiment | Candidate C delivered **67/100 correct** versus **62/100** for the historical verifier. Safety non-inferiority was not established. Candidate C remains experimental. |
 
 The evaluations used separate datasets, environments, and methods. The historical savings cover modeled hosted API spend only. [Technical report](docs/trustroute-technical-report.md)
+
+[Quick start](#local-docker-quick-start) · [Reproduce the evidence](#reproduce-the-evidence) · [Technical report](docs/trustroute-technical-report.md) · [Repository map](#repository-map)
+
+**Hosted inference is disabled by default.** Local verification decides whether an answer is accepted; a rejection requests escalation, but the application privacy policy independently decides whether hosted dispatch is authorized. Confidential operations remain local-only.
 
 ## Request lifecycle
 
@@ -66,10 +72,12 @@ From the repository root in PowerShell:
 
 ```powershell
 py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-gateway.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements-gateway.txt python-dotenv==1.2.2
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests -q
 .\.venv\Scripts\python.exe -B runs/grok-openrouter-final/verify_results.py
 ```
+
+GitHub Actions runs the offline suite on Ubuntu with Python 3.12, verifies the historical benchmark and Phase 6C frozen hashes, and checks commit whitespace. It installs only FastAPI, HTTPX, and python-dotenv plus their dependencies; it does not download models or call LLM providers.
 
 The tests use fake providers. The historical check recomputes metrics from saved responses and verifies source and dataset hashes. [Historical research](runs/grok-openrouter-final/README.md) · [Reliability evaluation](benchmarks/verifier_reliability/REPORT.md) · [Paired verifier experiment](benchmarks/verifier_experiment/REPORT.md) · [Replay commands](docs/trustroute-technical-report.md#reproducibility)
 
